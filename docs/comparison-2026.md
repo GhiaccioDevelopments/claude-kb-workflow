@@ -88,7 +88,7 @@ brainstorming → writing-plans → executing-plans → test-driven-development
 `claude-kb-workflow` starts from the opposite premise: **not a framework, but a shared memory**.
 
 ```
-12 subagents (2 orchestrators + 10 specialists) (what to do per stack)
+13 subagents (3 orchestrators + 10 specialists) (what to do per stack)
 + 16 patterns (what to avoid, generalized from real experience)
 + 6 methodological skills (how to reason, lightly)
 + KB-driven system (how to accumulate knowledge over time)
@@ -177,7 +177,7 @@ native features** or covered by other toolkits. That's why
 
 | kb-workflow feature | Status in Superpowers |
 |---------------------|----------------------|
-| **12 subagents (2 orchestrators + 10 specialists) for specific stacks** | Not present — Superpowers is stack-agnostic |
+| **13 subagents (3 orchestrators + 10 specialists) for specific stacks** | Not present — Superpowers is stack-agnostic |
 | **16 patterns generalized from real production** | Not present |
 | **`deploy-production-skill`** (Docker+Traefik) | Not present |
 | **`flutter-production-skill`** (Firebase, streaming, push) | Not present |

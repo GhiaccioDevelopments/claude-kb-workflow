@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Nuovo agente `quick-worker` (Haiku) per incarichi piccoli e chiusi; install.sh e README ora contano 13 agenti.
+- Nuovo `scripts/kb-commit.sh`: commit e push solo dei file indicati, con allarme se ci sono commit locali non riconosciuti.
+
 ## v0.3 — 2026-08-03
 
 ### 🌍 English front door

@@ -55,11 +55,11 @@ Prefer slides? The same method as [an interactive presentation in five acts](htt
 
 ### 2. Orchestrated subagents (`agents/`)
 
-12 subagents **with valid YAML frontmatter** (name/description/model): Claude
+13 subagents **with valid YAML frontmatter** (name/description/model): Claude
 registers them automatically and the main model (the **lead**) picks them
 on its own based on the description. Two tiers:
 
-- **Orchestrators**: `deep-reasoner` (Opus, reasoning phases) and `fast-worker` (Sonnet, mechanical work)
+- **Orchestrators**: `deep-reasoner` (Opus, reasoning phases), `fast-worker` (Sonnet, mechanical work) and `quick-worker` (Haiku, small closed tasks)
 - **10 multi-stack specialists**: `backend-dev`, `frontend-dev`, `mobile-dev`, `devops`, `database`, `integrations`, `realtime-dev`, `ci-cd` (Sonnet) + `reviewer`, `security` (Opus)
 
 The full system is in [`docs/orchestration.md`](docs/orchestration.md): flat
@@ -207,10 +207,11 @@ claude-kb-workflow/
 ├── TESTING-GUIDE.md             # Guide for people who want to test the toolkit
 ├── CONTRIBUTING.md              # How to contribute
 ├── LICENSE                      # MIT
-├── agents/                      # 12 subagents with frontmatter
+├── agents/                      # 13 subagents with frontmatter
 │   ├── README-AGENTI.md         # Decision tree + orchestration
 │   ├── deep-reasoner.md         # Opus — reasoning phases (NEW)
 │   ├── fast-worker.md           # Sonnet — mechanical work (NEW)
+│   ├── quick-worker.md          # Haiku — small closed tasks (NEW)
 │   ├── backend-dev.md           # Laravel + Node.js
 │   ├── frontend-dev.md          # Vue + React
 │   ├── mobile-dev.md            # Flutter

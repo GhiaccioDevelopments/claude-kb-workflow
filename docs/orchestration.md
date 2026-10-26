@@ -23,6 +23,7 @@ output) stay in the subagents' throwaway contexts.
 ```
                        ┌─ deep-reasoner (Opus)    → architecture, complex debugging, algorithms
   LEAD (orchestrates) ─┼─ fast-worker  (Sonnet)   → mechanical work, boilerplate, tests
+                       ├─ quick-worker (Haiku)    → small closed tasks, how is decided, a test proves it
                        ├─ 8 specialists (Sonnet)  → backend-dev, frontend-dev, mobile-dev,
                        │                            devops, database, integrations,
                        │                            realtime-dev, ci-cd
@@ -62,7 +63,7 @@ system: it forces a second read with a clean context.
    ## Orchestration flow (applies to all non-trivial work)
    You are the lead: plan, decompose, delegate to subagents — don't do
    the work yourself — and synthesize. Show the plan first, then execute.
-   - Reasoning -> deep-reasoner · Mechanical -> fast-worker
+   - Reasoning -> deep-reasoner · Small closed tasks -> quick-worker · Mechanical -> fast-worker
    - For everything else, pick the specialist from the pool's description.
    - Mandatory gate: before declaring done, pass through `reviewer`.
    - Exception: trivial/conversational tasks done directly, no ceremony.

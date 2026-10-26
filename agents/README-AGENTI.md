@@ -39,6 +39,7 @@ Gli agenti coprono i seguenti stack — ognuno è documentato con sezioni dedica
 |--------|-------|---------|
 | **deep-reasoner** | opus | Fasi ad alto ragionamento: architettura, debug complesso, algoritmi |
 | **fast-worker** | sonnet | Lavoro meccanico: parti standard, test, formattazione |
+| **quick-worker** | haiku | Incarichi piccoli e chiusi: stato locale, riassunti, modifiche meccaniche, piani già scritti, review di primo passaggio. Mai ssh/VPS, segreti, gate finale |
 
 **Specialisti di dominio**:
 
@@ -132,6 +133,7 @@ NON SO?
 |   |-- README-AGENTI.md        # Questa guida
 |   |-- deep-reasoner.md        # Opus - fasi di ragionamento
 |   |-- fast-worker.md          # Sonnet - lavoro meccanico
+|   |-- quick-worker.md         # Haiku - incarichi piccoli e chiusi
 |   |-- backend-dev.md          # Laravel + Node.js
 |   |-- frontend-dev.md         # Vue.js + React
 |   |-- mobile-dev.md           # Flutter/Dart
@@ -187,7 +189,7 @@ Il sistema di lavoro è a due livelli:
 - **Lead** = orchestratore: pianifica, decompone, sintetizza. Per policy delega
   SOLO il lead: l'annidamento (subagent che delega ad altri subagent) è tecnicamente
   possibile ma moltiplica token/latenza — evitalo (vedi `docs/orchestrazione.md`).
-- **deep-reasoner** (Opus) = fasi ad alto ragionamento; **fast-worker** (Sonnet) = lavoro meccanico.
+- **deep-reasoner** (Opus) = fasi ad alto ragionamento; **fast-worker** (Sonnet) = lavoro meccanico; **quick-worker** (Haiku) = incarichi piccoli e chiusi.
 - Gli specialisti di dominio (backend-dev, frontend-dev, mobile-dev, devops, database,
   integrations, realtime-dev, ci-cd, reviewer, security) sono subagent veri: hanno frontmatter
   YAML (`name`/`description`/`model`) e il lead li vede e li sceglie AUTOMATICAMENTE in base alla
@@ -195,7 +197,7 @@ Il sistema di lavoro è a due livelli:
 - La `description` nel frontmatter È il criterio di selezione: tenerla precisa.
 - Politica di routing (quando usare chi): definiscila nel tuo `~/.claude/CLAUDE.md` globale
   (es. una sezione "Flusso di orchestrazione" con le fasi ad alto ragionamento su deep-reasoner,
-  il lavoro meccanico su fast-worker, e un gate di review obbligatorio prima di dichiarare
+  il lavoro meccanico su fast-worker, gli incarichi piccoli e chiusi su quick-worker, e un gate di review obbligatorio prima di dichiarare
   un lavoro finito).
 - Backup/versionamento di questi agenti: questo stesso repo (`agents/`) — tienilo aggiornato
   con `git pull` e ricopia in `~/.claude/agents/` quando aggiorni un agente (vedi `scripts/install.sh`).

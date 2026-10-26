@@ -83,7 +83,7 @@ brainstorming → writing-plans → executing-plans → test-driven-development
 `claude-kb-workflow` parte da una premessa opposta: **non un framework, ma una memoria condivisa**.
 
 ```
-12 subagent (2 orchestratori + 10 specialisti) (cosa fare per stack)
+13 subagent (3 orchestratori + 10 specialisti) (cosa fare per stack)
 + 16 pattern (cosa evitare, generalizzati da esperienza reale)
 + 6 skill metodologiche (come ragionare, leggermente)
 + Sistema KB-driven (come accumulare conoscenza nel tempo)
@@ -167,7 +167,7 @@ In sostanza: 9 skill su 14 di Superpowers sono **duplicate da funzionalità nati
 
 | Feature kb-workflow | Stato in Superpowers |
 |---------------------|----------------------|
-| **12 subagent (2 orchestratori + 10 specialisti) per stack specifici** | Non presenti — Superpowers è stack-agnostic |
+| **13 subagent (3 orchestratori + 10 specialisti) per stack specifici** | Non presenti — Superpowers è stack-agnostic |
 | **16 pattern generalizzati da produzione reale** | Non presenti |
 | **`deploy-production-skill`** (Docker+Traefik) | Non presente |
 | **`flutter-production-skill`** (Firebase, streaming, push) | Non presente |

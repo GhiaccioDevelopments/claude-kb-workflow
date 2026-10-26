@@ -23,6 +23,7 @@ test) restano nei contesti usa-e-getta dei subagent.
 ```
                     ┌─ deep-reasoner (Opus)    → architettura, debug complesso, algoritmi
   LEAD (orchestra) ─┼─ fast-worker  (Sonnet)   → lavoro meccanico, parti standard, test
+                    ├─ quick-worker (Haiku)    → incarichi piccoli e chiusi, il come è deciso
                     ├─ 8 specialisti (Sonnet)  → backend-dev, frontend-dev, mobile-dev,
                     │                            devops, database, integrations,
                     │                            realtime-dev, ci-cd
@@ -61,7 +62,7 @@ sistema: obbliga una seconda lettura con un contesto pulito.
    ## Flusso di orchestrazione (vale per ogni lavoro non banale)
    Tu sei il lead: pianifica, decomponi, delega ai subagent — non eseguire
    tu il lavoro — e sintetizza. Mostra prima il piano, poi esegui.
-   - Ragionamento -> deep-reasoner · Meccanico -> fast-worker
+   - Ragionamento -> deep-reasoner · Piccoli e chiusi -> quick-worker · Meccanico -> fast-worker
    - Per il resto scegli lo specialista dalla description del pool.
    - Gate obbligatorio: prima di dichiarare finito, passa da `reviewer`.
    - Eccezione: task banali/conversazionali in prima persona, senza cerimonia.
