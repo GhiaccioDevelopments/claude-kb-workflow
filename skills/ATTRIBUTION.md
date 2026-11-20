@@ -20,3 +20,18 @@ Skills (whole folders, from ECC skills/):
 
 Agent (from ECC agents/):
 - silent-failure-hunter.md
+
+## Third-party skills (vetted, 2026-11-20)
+
+Each folder is a verbatim copy except as noted. Licenses in skills/licenses/<repo>.LICENSE.
+
+- TabooHarmony/roblox-brain (MIT), commit ceee4aaa5004502e2a51d78b3c33bba44d84742b
+  - skills/core/roblox-security, roblox-data, roblox-server-data, roblox-networking, roblox-performance; skills/design/roblox-game-design, roblox-monetization (same names)
+- gamedev-skills/awesome-gamedev-agent-skills (Apache-2.0), commit c6ca6c41c839b68319ffc08430b99ab768debc32
+  - skills/unity/unity-scriptableobjects, unity-input-system (same names)
+- coreyhaines31/marketingskills (MIT), commit 5b2b400eec1e7e1cec76245a715d0b0d4fd2a9c1
+  - skills/launch, copywriting, seo-audit, pricing, product-marketing -> installed as mkt-launch, mkt-copywriting, mkt-seo-audit, mkt-pricing, mkt-product-marketing (frontmatter name changed to match; evals/ dropped)
+- anthropics/skills (Apache-2.0, per skill LICENSE.txt), commit e4bb5d960d87126ff3b3a8af1a104b7db67560ba
+  - skills/webapp-testing (includes scripts/with_server.py and examples/, reviewed: local only)
+- sickn33/antigravity-awesome-skills (MIT code, CC BY 4.0 content; skill derived from vibeship-spawner-skills, Apache-2.0), commit 4a52ab5ef117bdce2c6ba8d87dd64df0c840dfea
+  - plugins/agentic-awesome-skills-claude/skills/discord-bot-architect (same name)
