@@ -15,6 +15,16 @@ Details live in `references/`:
 - `references/pitfalls.md` bugs we actually hit, with the cause. Read before reviewing or debugging.
 - `references/security-audit.md` pre-release security audit checklist (dupes, backdoors, HTTP handlers, integer wrap). Run before every sale zip.
 
+## PRIORITY #1: resmon as low as possible (owner rule, 2026-11-23)
+
+Every script we build has, as its main goal, the **lowest possible resmon on BOTH client and server** and very high optimization. This beats features and convenience: if a feature costs resmon, make it event-driven, cheaper, optional (config off by default) or drop it.
+- Design for 0.00 ms at rest on client AND server: no idle threads, no polling when an event, state bag, export or callback exists. Prefer events/state bags > slow polling > fast polling.
+- Every loop must justify its Wait; the longest Wait that still feels right. `Wait(0)` only while drawing/disabling controls, and only while that UI is open.
+- Server: no per-tick loops over all players unless unavoidable; time-slice, cache, batch DB writes, latent events for big payloads, no work for players who are not involved.
+- Client: cache natives and player ped/vehicle, distance checks before expensive natives, NUI messages only on change, no per-frame allocations/string building.
+- Every spec (`docs/plans/<name>.md`) states client + server resmon targets; every reviewer pass checks for loops/polling/GC churn as NO-GO items; README "Performance" lists measured `resmon 1` numbers (client and server).
+- See "Performance rules" below and `references/security-and-performance.md`.
+
 ## Brand and wording (hard rules)
 
 - Brand: **GhiaccioScripts** or **Ghiaccio Scripts**. NEVER "Ghiaccio FiveM Scripts", "GHIACCIO FIVEM SCRIPTS", "Ghiaccio . FiveM Scripts".
