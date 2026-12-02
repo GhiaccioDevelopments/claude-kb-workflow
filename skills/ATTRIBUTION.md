@@ -35,3 +35,10 @@ Each folder is a verbatim copy except as noted. Licenses in skills/licenses/<rep
   - skills/webapp-testing (includes scripts/with_server.py and examples/, reviewed: local only)
 - sickn33/antigravity-awesome-skills (MIT code, CC BY 4.0 content; skill derived from vibeship-spawner-skills, Apache-2.0), commit 4a52ab5ef117bdce2c6ba8d87dd64df0c840dfea
   - plugins/agentic-awesome-skills-claude/skills/discord-bot-architect (same name)
+
+## Web design skills (added 2026-12-02)
+
+- anthropics/skills (Apache-2.0, LICENSE.txt in each folder)
+  - skills/frontend-design, skills/theme-factory. Modified: DESIGN.md output section added (frontend-design) and design-md/ + themes/ folders (theme-factory).
+- vercel-labs/web-interface-guidelines (MIT, licenses/web-interface-guidelines.LICENSE)
+  - web-design-guidelines (skill wrapper that fetches command.md from the repo at run time)
