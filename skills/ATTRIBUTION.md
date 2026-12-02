@@ -42,3 +42,4 @@ Each folder is a verbatim copy except as noted. Licenses in skills/licenses/<rep
   - skills/frontend-design, skills/theme-factory. Modified: DESIGN.md output section added (frontend-design) and design-md/ + themes/ folders (theme-factory).
 - vercel-labs/web-interface-guidelines (MIT, licenses/web-interface-guidelines.LICENSE)
   - web-design-guidelines (skill wrapper that fetches command.md from the repo at run time)
+- responsive-design, design-system-generator: downloaded from GitHub by the owner; the exact source repo and license were not recorded. design-system-generator follows the DESIGN.md format of VoltAgent/awesome-design-md (MIT) and its design-references/ contain brand style notes (Stripe, Linear, Nike...) used only as references. Owners of the original work can open an issue to get credit or removal.
